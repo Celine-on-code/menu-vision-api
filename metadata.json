@@ -1,0 +1,6 @@
+{
+  "name": "Dot & Go 2.0 AI 菜單視覺辨識 API",
+  "description": "來點送 2.0（Dot & Go 2.0）模組 M1／T2：多模態菜單拍照辨識 API、結構化 JSON 人工微調後台、學生點餐與 $10 動態核銷預覽，以及一鍵下載 API 功能說明書。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
